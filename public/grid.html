@@ -105,6 +105,20 @@
         { key: "dept", title: "부서" },
         { key: "score", title: "점수", align: "right" },
       ];
+
+      var rows = [
+        { id: 1, name: "김철수", dept: "개발팀", score: 95 },
+        { id: 2, name: "이영희", dept: "디자인팀", score: 88 },
+        { id: 3, name: "박민수", dept: "기획팀", score: 92 },
+        { id: 4, name: "정수진", dept: "개발팀", score: 87 },
+        { id: 5, name: "최동현", dept: "마케팅팀", score: 90 },
+      ];
+
+      // 페이지 로드 시 그리드 렌더링
+      document.addEventListener("DOMContentLoaded", function () {
+        renderToken();
+        buildTable(columns, rows);
+      });
     </script>
   </body>
 </html>
